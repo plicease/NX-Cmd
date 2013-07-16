@@ -1,6 +1,8 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+
+0.03      2013-07-16 04:53:58 America/New_York
   - fix deps for nx dust
 
 0.02      2013-07-16 04:50:59 America/New_York
