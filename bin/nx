@@ -1,0 +1,20 @@
+#!/usr/bin/perl
+
+use strict;
+use warnings;
+use NX::Cmd;
+
+# PODNAME: nx
+# ABSTRACT: NX command engine
+# VERSION
+
+if(defined $ARGV[0])
+{
+  my $ret = NX::Cmd::run(@ARGV);
+  unless($ret)
+  { exit 2 }
+}
+else
+{
+  NX::Cmd::run('shell');
+}
