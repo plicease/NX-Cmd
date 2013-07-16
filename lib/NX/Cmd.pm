@@ -2,7 +2,7 @@ package NX::Cmd;
 
 use strict;
 use warnings;
-use 5.012;
+use 5.010;
 use File::HomeDir;
 use Path::Class qw( file dir );
 
