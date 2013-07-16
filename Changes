@@ -1,6 +1,7 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+  - fix deps for nx dust
 
 0.02      2013-07-16 04:50:59 America/New_York
   - add nx which
