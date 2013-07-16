@@ -1,6 +1,8 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+  - add nx which
+  - add nx dust
 
 0.01      2013-07-16 04:26:36 America/New_York
   - initial version
