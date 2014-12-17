@@ -2,7 +2,7 @@ package NX::Cmd::path;
 
 use strict;
 use warnings;
-use v5.10;
+use 5.010;
 use NX::Cmd;
 
 sub main
