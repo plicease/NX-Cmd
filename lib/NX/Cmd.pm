@@ -19,16 +19,12 @@ sub path
   {
     $path = [];
     
-    foreach my $try (
-      map { $_->absolute } 
-      dir(File::HomeDir->my_home, qw( .nx script )), 
-      dir(File::HomeDir->my_home, qw( web script )), 
-      dir('', qw( web script)),
-      map { dir($_, qw( NX Cmd )) } @INC,
-    )
-    {
-      push @$path, $try if -d $try;
-    }
+    @$path = grep { -d }
+             map { $_->absolute }
+             dir(File::HomeDir->my_home, qw( .nx script )),
+             dir(File::HomeDir->my_home, qw( web script )),
+             dir('', qw( web script)),
+             map { dir($_, qw( NX Cmd )) } @INC;
   }
   
   return @$path; 
