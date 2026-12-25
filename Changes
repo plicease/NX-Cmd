@@ -1,6 +1,7 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+  - Release is now automated with a GitHub Actions workflow
 
 0.03      2013-07-16 04:53:58 America/New_York
   - fix deps for nx dust
